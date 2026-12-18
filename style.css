@@ -20,6 +20,10 @@ body {
 }
 main {
     flex: 1;
+    display: flex;
+    justify-content: space-evenly;
+    align-content: center;
+    align-items: center;
     background-color: var(--color-bg-base);
 }
 footer {
@@ -27,6 +31,30 @@ footer {
     font-weight: normal;
     height: 50px;
     text-align: center;
+}
+#next, #previous {
+    position: absolute;
+    top: 7rem;
+}
+#next {
+    left: 0;
+}
+#previous {
+    right: 0;
+}
+#carousel {
+    width: 20rem;
+    height: 15rem;
+    background-color: lightgrey;
+    position: relative;
+    
+    outline: 0.25rem solid black;
+}
+.carouselItem {
+    width: 5rem;
+    height: 5rem;
+    
+    display: none;
 }
 a {
     color: var(--color-text);
