@@ -43,8 +43,8 @@ footer {
     left: 0;
 }
 #carousel {
-    width: 20rem;
-    height: 15rem;
+    width: 35rem;
+    height: 25rem;
     background-color: lightgrey;
     position: relative;
     
@@ -55,8 +55,8 @@ footer {
     
 }
 .carouselItem {
-    width: 5rem;
-    height: 5rem;
+    width: fit-content;
+    height: fit-content;
     
     display: none;
     
