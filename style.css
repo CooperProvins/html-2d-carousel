@@ -59,6 +59,8 @@ footer {
     height: 5rem;
     
     display: none;
+    
+    outline: 0.25rem solid black;
 }
 .carouselItem.shown {
     display: block;
