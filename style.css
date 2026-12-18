@@ -37,10 +37,10 @@ footer {
     top: 7rem;
 }
 #next {
-    left: 0;
+    right: 0;
 }
 #previous {
-    right: 0;
+    left: 0;
 }
 #carousel {
     width: 20rem;
@@ -49,12 +49,19 @@ footer {
     position: relative;
     
     outline: 0.25rem solid black;
+    
+    display: grid;
+    place-items: center;
+    
 }
 .carouselItem {
     width: 5rem;
     height: 5rem;
     
     display: none;
+}
+.carouselItem.shown {
+    display: block;
 }
 a {
     color: var(--color-text);
